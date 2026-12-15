@@ -2,7 +2,7 @@
 
 Me chamo João Victor Nogueira, tenho 20 anos e sou de Uberlândia - MG. Que é aonde moro atualmente.
 
-Sou estudante de **Sistemas de Informação** na Universidade de Uberaba - UNIUBE, analista de MIS Jr. com experiência em análise de dados, relatórios gerenciais e automação de processos
+Sou estudante de **Sistemas de Informação** na Universidade de Uberaba - UNIUBE, Desenvolvedor Web Jr. com experiência em análise de dados, relatórios gerenciais e automação de processos
 
 Sou interessado por transformar dados em decisões estratégicas, atualmente expandindo minha stack com JavaScript, Python, R e desenvolvimento web, com foco em crescimento profissional na área de ML engineer.
 
